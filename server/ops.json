@@ -1,5 +1,11 @@
 [
   {
+    "uuid": "a97d7027-1ae1-3ce0-86e3-0fd135c5661e",
+    "name": "aaa",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
     "uuid": "febdbb10-b91d-3d00-9817-1ff489b34cde",
     "name": "Neonic",
     "level": 4,
